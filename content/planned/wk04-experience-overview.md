@@ -1,11 +1,11 @@
 ---
 title: "Experience: Copilot as the front door to work"
-standfirst: "The Copilot experience is where every other AI investment becomes visible to people—or quietly disappears."
-week: 4
-publish_date: 2027-01-25
-layer: Experience
-lens: Layer overview
-tags: [Copilot, Experience, Adoption, Frontier Firm]
+date: "25 January 2027"
+published: "2027-01-25"
+section: "thoughts"
+order: 4
+excerpt: "The Copilot experience is where every other AI investment becomes visible to people—or quietly disappears."
+tags: ["Copilot","Experience","Adoption","Frontier Firm"]
 ---
 
 The easiest way to judge Copilot is by what it can do in a demo. The harder question is what someone actually meets at nine on a Tuesday morning, with a real task in front of them, when they open Teams, Outlook or the Copilot app.

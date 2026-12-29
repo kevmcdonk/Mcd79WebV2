@@ -1,11 +1,11 @@
 ---
 title: "Intelligence: turning business skills into AI capability"
-standfirst: "Anyone can buy the interface; the difference comes from turning what your organisation knows how to do into skills, tools and agents that people can trust and reuse."
-week: 14
-publish_date: 2027-04-05
-layer: Intelligence
-lens: Overview
-tags: [Intelligence, Agents, MCP, A2A]
+date: "5 April 2027"
+published: "2027-04-05"
+section: "thoughts"
+order: 14
+excerpt: "Anyone can buy the interface; the difference comes from turning what your organisation knows how to do into skills, tools and agents that people can trust and reuse."
+tags: ["Intelligence","Agents","MCP","A2A"]
 ---
 
 The easiest part of an AI programme to buy is the interface. Copilot arrives in Outlook, Teams and Word, and everyone gets the same chat box on the same day. The harder question is what sits behind it—what that box can do for your organisation that it cannot do for anyone else.

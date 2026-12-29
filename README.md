@@ -20,6 +20,12 @@ You can start editing the page by modifying `app/page.tsx`. The page auto-update
 
 This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
 
+## Writing posts
+
+Use the [Welcome post](./content/thoughts/2026/08/12/welcome-to-the-new-mcd79.md) as the front matter template for new Thoughts posts. Use a human-readable `date`, a quoted ISO `published` date (`YYYY-MM-DD`), a numeric `order`, and a list of string `tags`.
+
+Keep drafts in `content/planned`, where the site does not read them. To publish a Thoughts post, move it to `content/thoughts/YYYY/MM/DD` using its `published` date. The date does not automatically publish a draft or hide a future-dated post in `content/thoughts`.
+
 ## Learn More
 
 To learn more about Next.js, take a look at the following resources:

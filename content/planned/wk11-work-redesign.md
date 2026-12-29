@@ -1,11 +1,11 @@
 ---
 title: "Human-agent teams: redesigning work, not just tasks"
-standfirst: "The value of agents sits in redesigned work, not in old tasks done slightly faster."
-week: 11
-publish_date: 2027-03-15
-layer: "Cross-cutting (most visible in Intelligence)"
-lens: "Work & Process Redesign (recommended theme)"
-tags: [work-redesign, agents, agent-boss, human-agent-teams]
+date: "15 March 2027"
+published: "2027-03-15"
+section: "thoughts"
+order: 11
+excerpt: "The value of agents sits in redesigned work, not in old tasks done slightly faster."
+tags: ["work-redesign","Agents","Agent boss","human-agent-teams"]
 ---
 
 The easiest way to use an agent is to point it at a task you already do. The harder question is whether that task should exist at all.

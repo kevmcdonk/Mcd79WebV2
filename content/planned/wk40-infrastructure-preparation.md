@@ -1,11 +1,11 @@
 ---
 title: "Infrastructure · Preparation: baseline controls before you scale"
-standfirst: "Build the guardrails while the road is still quiet—retrofitting them at full speed costs more and protects less."
-week: 40
-publish_date: 2027-10-04
-layer: Infrastructure
-lens: Preparation
-tags: [Infrastructure, Preparation, Zero Trust, Agent identity]
+date: "4 October 2027"
+published: "2027-10-04"
+section: "thoughts"
+order: 40
+excerpt: "Build the guardrails while the road is still quiet—retrofitting them at full speed costs more and protects less."
+tags: ["Infrastructure","Preparation","Zero Trust","Agent identity"]
 ---
 
 The easiest way to prepare for AI is to run a security review of Copilot, tick it off and move on. The harder question is what happens when the hundredth agent arrives, built by someone you have never met, connected to a system you didn't know it could reach.

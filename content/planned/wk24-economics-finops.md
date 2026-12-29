@@ -1,11 +1,11 @@
 ---
 title: "The economics of agents: Copilot Credits and AI FinOps"
-standfirst: "Agents turn AI from a licence you buy once into a meter that keeps running, so cost has to be designed, watched and tied to outcomes—not discovered on the invoice."
-week: 24
-publish_date: 2027-06-14
-layer: Recommended (applies to every layer)
-lens: Economics & FinOps
-tags: [FinOps, Copilot Credits, Copilot Studio, Measurement]
+date: "14 June 2027"
+published: "2027-06-14"
+section: "thoughts"
+order: 24
+excerpt: "Agents turn AI from a licence you buy once into a meter that keeps running, so cost has to be designed, watched and tied to outcomes—not discovered on the invoice."
+tags: ["FinOps","Copilot Credits","Copilot Studio","Measurement"]
 ---
 
 The easiest way to budget for Copilot used to be simple arithmetic: licences multiplied by people. The harder question now is what an agent costs when it runs at 3am on an event trigger, calls five tools and reasons over a long document—and whether that was worth it.

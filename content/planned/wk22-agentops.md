@@ -1,11 +1,11 @@
 ---
 title: "AgentOps: the lifecycle of a digital worker"
-standfirst: "An agent is not finished when it is published—it is a service that has to be released, watched, improved and, one day, retired."
-week: 22
-publish_date: 2027-05-31
-layer: Recommended (applies to every layer)
-lens: Lifecycle & Operations (AgentOps)
-tags: [AgentOps, Copilot Studio, Microsoft Foundry, Agent 365]
+date: "31 May 2027"
+published: "2027-05-31"
+section: "thoughts"
+order: 22
+excerpt: "An agent is not finished when it is published—it is a service that has to be released, watched, improved and, one day, retired."
+tags: ["AgentOps","Copilot Studio","Microsoft Foundry","Agent 365"]
 ---
 
 The easiest part of an agent's life is the day it is built. The harder question is what happens on day 90, when the model underneath it has changed, the policy it quotes has been rewritten and the person who made it has moved team.

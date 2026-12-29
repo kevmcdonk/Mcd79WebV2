@@ -1,11 +1,11 @@
 ---
 title: "Open by design: interoperability, model choice and resilience"
-standfirst: "The AI stack will keep changing under you, so design for swapping parts and for the day a service is unavailable—not for the vendor you happen to use today."
-week: 25
-publish_date: 2027-06-21
-layer: Recommended (cross-cutting theme)
-lens: Interoperability & Resilience
-tags: [Interoperability, MCP, A2A, Resilience]
+date: "21 June 2027"
+published: "2027-06-21"
+section: "thoughts"
+order: 25
+excerpt: "The AI stack will keep changing under you, so design for swapping parts and for the day a service is unavailable—not for the vendor you happen to use today."
+tags: ["Interoperability","MCP","A2A","Resilience"]
 ---
 
 The easiest way to build an AI capability is to pick one platform, one model and one way of connecting things, and go. The harder question is what happens when that model is retired, a better one appears, a regulator asks where your data is processed, or the service simply isn't there on a Monday morning.

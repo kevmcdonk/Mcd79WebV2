@@ -1,11 +1,11 @@
 ---
 title: "Intelligence · Governance: taming agent sprawl"
-standfirst: "Agent governance is not about stopping people building—it is about always knowing what exists, who owns it, what it can do and when it should stop."
-week: 16
-publish_date: 2027-04-19
-layer: Intelligence
-lens: Governance
-tags: [Intelligence, Agent governance, Agent 365, Copilot Studio]
+date: "19 April 2027"
+published: "2027-04-19"
+section: "thoughts"
+order: 16
+excerpt: "Agent governance is not about stopping people building—it is about always knowing what exists, who owns it, what it can do and when it should stop."
+tags: ["Intelligence","Agent governance","Agent 365","Copilot Studio"]
 ---
 
 The easiest way to govern agents is to stop people building them. It is also the quickest way to push them towards tools you can't see. The harder question is how to let people build and still know what exists, who owns it and what it is allowed to do.

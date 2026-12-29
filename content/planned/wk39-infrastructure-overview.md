@@ -1,11 +1,11 @@
 ---
 title: "Infrastructure: guardrails that let AI run safely"
-standfirst: "Guardrails are not the brakes on AI adoption—they are what lets you keep your foot on the accelerator."
-week: 39
-publish_date: 2027-09-27
-layer: Infrastructure
-lens: Layer overview
-tags: [Infrastructure, Security, Governance, Zero Trust]
+date: "27 September 2027"
+published: "2027-09-27"
+section: "thoughts"
+order: 39
+excerpt: "Guardrails are not the brakes on AI adoption—they are what lets you keep your foot on the accelerator."
+tags: ["Infrastructure","Security","Governance","Zero Trust"]
 ---
 
 The easiest way to talk about AI security is to list products. Purview, Entra, Defender, a dashboard or two. The harder question is whether those controls let people keep working with AI safely when something changes—a new agent, a new regulation, a new kind of attack.

@@ -1,11 +1,11 @@
 ---
 title: "Experience · Preparation: getting people, devices and apps Copilot-ready"
-standfirst: "A good first week with Copilot is designed, not discovered: the right people, on current apps, with a clear reason to open it."
-week: 5
-publish_date: 2027-02-01
-layer: Experience
-lens: Preparation
-tags: [Copilot, Adoption, Champions, Deployment]
+date: "1 February 2027"
+published: "2027-02-01"
+section: "thoughts"
+order: 5
+excerpt: "A good first week with Copilot is designed, not discovered: the right people, on current apps, with a clear reason to open it."
+tags: ["Copilot","Adoption","Champions","Deployment"]
 ---
 
 The easiest way to start a Copilot rollout is to assign licences and send an announcement. The harder question is what happens in the first ten minutes after someone opens it.

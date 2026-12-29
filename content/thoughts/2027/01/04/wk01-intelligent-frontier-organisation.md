@@ -1,11 +1,11 @@
 ---
 title: "The Intelligence Framework: a four-layer model for 2027"
-standfirst: "A Frontier organisation is not one that just bought the most AI but is one that built the layers underneath it to work together."
-week: 1
-publish_date: 2027-01-04
-layer: "All layers (series introduction)"
-lens: "All four lenses"
-tags: [frontier-firm, framework, maturity, copilot]
+date: "4 January 2027"
+published: "2027-01-04"
+section: "thoughts"
+order: 1
+excerpt: "A Frontier organisation is not one that just bought the most AI but is one that built the layers underneath it to work together."
+tags: ["Frontier Firm","framework","maturity","Copilot"]
 ---
 
 The easiest way to describe an AI programme is by what it has switched on. The harder question is what has to be true underneath for any of it to keep working.

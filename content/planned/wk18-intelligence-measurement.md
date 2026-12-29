@@ -1,11 +1,11 @@
 ---
 title: "Intelligence · Measurement: do your agents actually do the job?"
-standfirst: "Usage tells you an agent is busy; evaluation, outcomes and cost per successful task tell you whether it is worth keeping."
-week: 18
-publish_date: 2027-05-03
-layer: Intelligence
-lens: Measurement
-tags: [Intelligence, Agent evaluation, Copilot Credits, Measurement]
+date: "3 May 2027"
+published: "2027-05-03"
+section: "thoughts"
+order: 18
+excerpt: "Usage tells you an agent is busy; evaluation, outcomes and cost per successful task tell you whether it is worth keeping."
+tags: ["Intelligence","Agent evaluation","Copilot Credits","Measurement"]
 ---
 
 The easiest thing to measure about an agent is how often it is used. Every platform gives you that number for free. The harder question is whether the agent did the job—correctly, safely and at a cost the work can justify.

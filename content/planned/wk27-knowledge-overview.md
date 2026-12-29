@@ -1,11 +1,11 @@
 ---
 title: "Knowledge & Data: the fuel for intelligence"
-standfirst: "Copilot and agents are only as good as what they are grounded on, so treat knowledge as something you prepare, govern, share and measure—not a pile of files you hope the index will sort out."
-week: 27
-publish_date: 2027-07-05
-layer: Knowledge & Data
-lens: Overview
-tags: [knowledge management, SharePoint, Microsoft Graph, data governance]
+date: "5 July 2027"
+published: "2027-07-05"
+section: "thoughts"
+order: 27
+excerpt: "Copilot and agents are only as good as what they are grounded on, so treat knowledge as something you prepare, govern, share and measure—not a pile of files you hope the index will sort out."
+tags: ["knowledge management","SharePoint","Microsoft Graph","data governance"]
 ---
 
 The easiest way to improve a Copilot answer is to change the prompt. The harder question is what Copilot was reading when it gave the wrong one.

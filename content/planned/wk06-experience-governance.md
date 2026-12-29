@@ -1,11 +1,11 @@
 ---
 title: "Experience · Governance: curating what people see"
-standfirst: "People trust the Copilot experience when it is curated: fewer, better agents, predictable change and a clear place to get help."
-week: 6
-publish_date: 2027-02-08
-layer: Experience
-lens: Governance
-tags: [Copilot, Governance, Agents, Agent 365]
+date: "8 February 2027"
+published: "2027-02-08"
+section: "thoughts"
+order: 6
+excerpt: "People trust the Copilot experience when it is curated: fewer, better agents, predictable change and a clear place to get help."
+tags: ["Copilot","Governance","Agents","Agent 365"]
 ---
 
 The easiest way to govern the Copilot experience is to leave the defaults on and react when something goes wrong. The harder question is what people should see when they open Copilot—and who decided.

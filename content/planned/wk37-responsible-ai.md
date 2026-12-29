@@ -1,11 +1,11 @@
 ---
 title: "Responsible AI and ethics in practice"
-standfirst: "Responsible AI is not a set of values on a wall; it is a few habits done every time the stakes rise."
-week: 37
-publish_date: 2027-09-13
-layer: "Cross-cutting (most visible in Infrastructure)"
-lens: "Responsible AI & Ethics (recommended theme)"
-tags: [responsible-ai, ethics, impact-assessment, transparency]
+date: "13 September 2027"
+published: "2027-09-13"
+section: "thoughts"
+order: 37
+excerpt: "Responsible AI is not a set of values on a wall; it is a few habits done every time the stakes rise."
+tags: ["Responsible AI","ethics","impact-assessment","transparency"]
 ---
 
 The easiest way to "do" responsible AI is to publish a set of principles. The harder question is what changes on the day a team wants to put an agent in front of customers.

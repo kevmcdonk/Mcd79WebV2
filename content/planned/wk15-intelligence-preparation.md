@@ -1,11 +1,11 @@
 ---
 title: "Intelligence · Preparation: mapping your business capabilities to skills"
-standfirst: "Agents built from a capability map become reusable organisational skill; agents built from a list of ideas become a pile of one-offs."
-week: 15
-publish_date: 2027-04-12
-layer: Intelligence
-lens: Preparation
-tags: [Intelligence, Capability mapping, Agent Skills, MCP]
+date: "12 April 2027"
+published: "2027-04-12"
+section: "thoughts"
+order: 15
+excerpt: "Agents built from a capability map become reusable organisational skill; agents built from a list of ideas become a pile of one-offs."
+tags: ["Intelligence","Capability mapping","Agent Skills","MCP"]
 ---
 
 The easiest way to start with agents is to ask people what they would like to build. You will get a long list within a week. The harder question is what the organisation actually does—and which of those things deserve to become reusable AI capability.

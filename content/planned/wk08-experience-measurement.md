@@ -1,11 +1,11 @@
 ---
 title: "Experience · Measurement: from active users to meaningful use"
-standfirst: "Active users tell you Copilot is being opened; meaningful use tells you it has become part of how the work gets done."
-week: 8
-publish_date: 2027-02-22
-layer: Experience
-lens: Measurement
-tags: [Copilot, Measurement, Copilot Analytics, Viva Insights]
+date: "22 February 2027"
+published: "2027-02-22"
+section: "thoughts"
+order: 8
+excerpt: "Active users tell you Copilot is being opened; meaningful use tells you it has become part of how the work gets done."
+tags: ["Copilot","Measurement","Copilot Analytics","Viva Insights"]
 ---
 
 The easiest number to report about Copilot is the percentage of licensed people who are active. The harder question is what "active" actually tells you.

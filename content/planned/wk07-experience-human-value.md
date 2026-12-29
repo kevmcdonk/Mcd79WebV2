@@ -1,11 +1,11 @@
 ---
 title: "Experience · Human value: designing for people, not prompts"
-standfirst: "Copilot earns its place when it strengthens people's judgement, confidence and access to work—not when it simply makes them faster."
-week: 7
-publish_date: 2027-02-15
-layer: Experience
-lens: Human value
-tags: [Copilot, Human value, Accessibility, Critical thinking]
+date: "15 February 2027"
+published: "2027-02-15"
+section: "thoughts"
+order: 7
+excerpt: "Copilot earns its place when it strengthens people's judgement, confidence and access to work—not when it simply makes them faster."
+tags: ["Copilot","Human value","Accessibility","Critical thinking"]
 ---
 
 The easiest way to talk about Copilot is in minutes saved. The harder question is what happens to the person doing the work: their judgement, their confidence, their sense that the work is still theirs.

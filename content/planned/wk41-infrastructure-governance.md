@@ -1,11 +1,11 @@
 ---
 title: "Infrastructure · Governance: continuous AI assurance"
-standfirst: "AI governance is not a policy you publish once—it is evidence you keep producing."
-week: 41
-publish_date: 2027-10-11
-layer: Infrastructure
-lens: Governance
-tags: [Infrastructure, Governance, Compliance, Responsible AI]
+date: "11 October 2027"
+published: "2027-10-11"
+section: "thoughts"
+order: 41
+excerpt: "AI governance is not a policy you publish once—it is evidence you keep producing."
+tags: ["Infrastructure","Governance","Compliance","Responsible AI"]
 ---
 
 The easiest way to govern AI is to write a policy, publish it on the intranet and point to it when someone asks. The harder question is whether you could show a regulator, a customer or your own staff that the policy is being followed—this month, for the agents that went live last week.

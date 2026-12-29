@@ -1,11 +1,11 @@
 ---
 title: "Infrastructure · Human value: people as part of the guardrail"
-standfirst: "The strongest AI guardrail is a person who understands the risk and feels safe to speak up."
-week: 42
-publish_date: 2027-10-18
-layer: Infrastructure
-lens: Human value
-tags: [Infrastructure, Human value, Prompt injection, Security culture]
+date: "18 October 2027"
+published: "2027-10-18"
+section: "thoughts"
+order: 42
+excerpt: "The strongest AI guardrail is a person who understands the risk and feels safe to speak up."
+tags: ["Infrastructure","Human value","Prompt injection","Security culture"]
 ---
 
 The easiest way to think about AI security is as a technical problem: configure the right policies and the risk goes away. The harder question is what happens when a perfectly configured Copilot is asked to summarise an email that was written to manipulate it.

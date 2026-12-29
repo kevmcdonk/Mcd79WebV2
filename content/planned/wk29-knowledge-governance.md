@@ -1,11 +1,11 @@
 ---
 title: "Knowledge · Governance: keeping knowledge fresh and safe"
-standfirst: "Knowledge decays the moment you stop looking after it, so governance for AI is about owners, lifecycles and labels that run every month—not a clean-up you did once before go-live."
-week: 29
-publish_date: 2027-07-19
-layer: Knowledge & Data
-lens: Governance
-tags: [Microsoft Purview, site lifecycle management, sensitivity labels, data governance]
+date: "19 July 2027"
+published: "2027-07-19"
+section: "thoughts"
+order: 29
+excerpt: "Knowledge decays the moment you stop looking after it, so governance for AI is about owners, lifecycles and labels that run every month—not a clean-up you did once before go-live."
+tags: ["Microsoft Purview","site lifecycle management","sensitivity labels","data governance"]
 ---
 
 The easiest way to pass a Copilot readiness review is a big clean-up the month before launch. The harder question is what the tenant looks like a year later.

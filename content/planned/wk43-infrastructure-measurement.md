@@ -1,11 +1,11 @@
 ---
 title: "Infrastructure · Measurement: proving your guardrails work"
-standfirst: "A guardrail you can't measure is a guardrail you are only hoping works."
-week: 43
-publish_date: 2027-10-25
-layer: Infrastructure
-lens: Measurement
-tags: [Infrastructure, Measurement, Security posture, Purview]
+date: "25 October 2027"
+published: "2027-10-25"
+section: "thoughts"
+order: 43
+excerpt: "A guardrail you can't measure is a guardrail you are only hoping works."
+tags: ["Infrastructure","Measurement","Security posture","Purview"]
 ---
 
 The easiest way to measure AI security is to count the policies you have switched on. The harder question is whether those policies are doing anything—whether they cover the right people, catch the right content, and whether risk is going up or down.

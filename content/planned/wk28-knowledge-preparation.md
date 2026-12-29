@@ -1,11 +1,11 @@
 ---
 title: "Knowledge · Preparation: making content AI-ready"
-standfirst: "Copilot surfaces whatever people can already reach, so preparing content is about choosing what should be found and fixing what shouldn't—not cleaning every file in the tenant."
-week: 28
-publish_date: 2027-07-12
-layer: Knowledge & Data
-lens: Preparation
-tags: [oversharing, SharePoint Advanced Management, information architecture, Copilot readiness]
+date: "12 July 2027"
+published: "2027-07-12"
+section: "thoughts"
+order: 28
+excerpt: "Copilot surfaces whatever people can already reach, so preparing content is about choosing what should be found and fixing what shouldn't—not cleaning every file in the tenant."
+tags: ["oversharing","SharePoint Advanced Management","information architecture","Copilot readiness"]
 ---
 
 The easiest way to get ready for Copilot is to buy licences and switch it on. The harder question is what it will find when it gets there.

@@ -1,11 +1,11 @@
 ---
 title: "Building AI fluency: skills, culture and change"
-standfirst: "AI fluency is not a course people complete; it is a habit an organisation makes safe, visible and worth building."
-week: 12
-publish_date: 2027-03-22
-layer: "Cross-cutting (most visible in Experience)"
-lens: "Skills, Culture & Change (recommended theme)"
-tags: [skills, ai-fluency, champions, change-management]
+date: "22 March 2027"
+published: "2027-03-22"
+section: "thoughts"
+order: 12
+excerpt: "AI fluency is not a course people complete; it is a habit an organisation makes safe, visible and worth building."
+tags: ["skills","ai-fluency","Champions","change-management"]
 ---
 
 The easiest way to "do" AI skills is to run a prompting webinar and count attendees. The harder question is whether anyone works differently a month later.

@@ -1,11 +1,11 @@
 ---
 title: "Four lenses, five levels: how to judge your AI maturity"
-standfirst: "A maturity score is only useful if it is honest, backed by evidence and tells you which single step to take next."
-week: 2
-publish_date: 2027-01-11
-layer: "All layers"
-lens: "All four lenses"
-tags: [maturity, assessment, measurement, governance]
+date: "11 January 2027"
+published: "2027-01-11"
+section: "thoughts"
+order: 2
+excerpt: "A maturity score is only useful if it is honest, backed by evidence and tells you which single step to take next."
+tags: ["maturity","assessment","Measurement","Governance"]
 ---
 
 The easiest way to judge AI maturity is to count things: licences assigned, active users, agents built. The harder question is whether any of it is repeatable, owned and getting better.

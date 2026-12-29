@@ -1,11 +1,11 @@
 ---
 title: "Start with why: strategy and leadership for a Frontier organisation"
-standfirst: "The four layers describe what an intelligent organisation is built from; strategy and leadership decide what it is for."
-week: 3
-publish_date: 2027-01-18
-layer: "Strategy & Leadership (proposed fifth layer, above Experience)"
-lens: "All four lenses"
-tags: [strategy, leadership, frontier-firm, operating-model]
+date: "18 January 2027"
+published: "2027-01-18"
+section: "thoughts"
+order: 3
+excerpt: "The four layers describe what an intelligent organisation is built from; strategy and leadership decide what it is for."
+tags: ["strategy","leadership","Frontier Firm","operating-model"]
 ---
 
 The easiest way to start an AI programme is to buy licences and switch things on. The harder question is what all of it is for.

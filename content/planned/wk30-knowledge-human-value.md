@@ -1,11 +1,11 @@
 ---
 title: "Knowledge · Human value: everyone is a knowledge curator"
-standfirst: "AI can only amplify what people have shared, so the real work of knowledge for AI is helping people capture, write and curate what they know—not waiting for a tool to do it for them."
-week: 30
-publish_date: 2027-07-26
-layer: Knowledge & Data
-lens: Human value
-tags: [knowledge management, communities of practice, tacit knowledge, SharePoint]
+date: "26 July 2027"
+published: "2027-07-26"
+section: "thoughts"
+order: 30
+excerpt: "AI can only amplify what people have shared, so the real work of knowledge for AI is helping people capture, write and curate what they know—not waiting for a tool to do it for them."
+tags: ["knowledge management","communities of practice","tacit knowledge","SharePoint"]
 ---
 
 The easiest way to talk about knowledge for AI is in terms of sites, labels and indexes. The harder question is where the knowledge actually is.

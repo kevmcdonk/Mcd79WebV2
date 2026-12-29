@@ -1,11 +1,11 @@
 ---
 title: "Intelligence · Human value: keeping people in the loop"
-standfirst: "A human in the loop only counts if that person has the context, time and authority to change the outcome—so design the checkpoint, not just the box on the diagram."
-week: 17
-publish_date: 2027-04-26
-layer: Intelligence
-lens: Human value
-tags: [Intelligence, Human-in-the-loop, Agent boss, Responsible AI]
+date: "26 April 2027"
+published: "2027-04-26"
+section: "thoughts"
+order: 17
+excerpt: "A human in the loop only counts if that person has the context, time and authority to change the outcome—so design the checkpoint, not just the box on the diagram."
+tags: ["Intelligence","Human-in-the-loop","Agent boss","Responsible AI"]
 ---
 
 "Human in the loop" is easy to write on an architecture diagram. The harder question is whether the human can actually do anything useful when the loop reaches them.

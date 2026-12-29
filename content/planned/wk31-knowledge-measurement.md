@@ -1,11 +1,11 @@
 ---
 title: "Knowledge · Measurement: is your knowledge healthy?"
-standfirst: "You can't improve answers you don't measure, so connect the health of your sources to the quality of your AI—not storage totals and site counts."
-week: 31
-publish_date: 2027-08-02
-layer: Knowledge & Data
-lens: Measurement
-tags: [measurement, Microsoft Purview, Copilot Studio, knowledge management]
+date: "2 August 2027"
+published: "2027-08-02"
+section: "thoughts"
+order: 31
+excerpt: "You can't improve answers you don't measure, so connect the health of your sources to the quality of your AI—not storage totals and site counts."
+tags: ["Measurement","Microsoft Purview","Copilot Studio","knowledge management"]
 ---
 
 The easiest way to report on knowledge is storage used and sites created. The harder question is whether any of it is helping people get the right answer.

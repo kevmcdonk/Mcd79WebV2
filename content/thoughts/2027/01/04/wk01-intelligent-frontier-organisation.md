@@ -31,7 +31,7 @@ Experience is the Copilot surface where people work: Microsoft Copilot, Copilot 
 - Standard release (the default)
 - Deferred release (roughly 30 days later for major updates)
 
-The Microsoft 365 Apps stay on their own update channels, and Targeted release retires for commercial clouds in January 2027 - see (Microsoft Learn announcement)[https://learn.microsoft.com/en-us/microsoft-365/change-management/targeted-release-retirement?view=o365-worldwide].
+The Microsoft 365 Apps stay on their own update channels, and Targeted release retires for commercial clouds in January 2027 - see [Microsoft Learn announcement](https://learn.microsoft.com/en-us/microsoft-365/change-management/targeted-release-retirement?view=o365-worldwide).
 
 ### Intelligence
 

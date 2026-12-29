@@ -9,11 +9,11 @@ tags: ["Copilot","Value","Adoption"]
 ---
 The easiest way to demonstrate Copilot is to start with a blank page and ask it to create something. The harder question is whether the result improves the work that matters to you.
 
-That difference—between an impressive response and a useful outcome—is where the value of Copilot lives.
+That difference between an impressive response and a useful outcome is where the value of Copilot lives.
 
-## Start with a task, not a feature
+## Start with a task
 
-People rarely begin their day wanting to “use AI”. They want to prepare for a meeting, understand a document, respond to a customer, analyse a set of information, or turn a rough idea into something colleagues can use. Copilot should be assessed against that task.
+People rarely begin their day wanting to "use AI". They want to prepare for a meeting, understand a document, respond to a customer, analyse a set of information, or turn a rough idea into something colleagues can use. Copilot should be assessed against that task.
 
 A good starting scenario has enough friction to matter, happens often enough to learn from, and produces an outcome whose quality can be judged. Summarising a meeting may save time, but the real test is whether the summary helps people act. Drafting a document may accelerate the first version, but the value depends on whether the author can improve it with less effort than starting from scratch.
 
